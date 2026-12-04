@@ -1,0 +1,16 @@
+name : validation
+
+on: push
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: downlode-code
+        uses: actions/checkout@v4
+
+      - name: validate html
+        run: test -f index.html
+
+      - name: validate js
+        run: test -f script.js
+        
