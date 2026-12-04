@@ -1,0 +1,16 @@
+name: second workflow
+
+on: push
+
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: wel-come
+        run: echo "welcome"
+
+  sec-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: wel-come2
+        run: echo "welcome2"
